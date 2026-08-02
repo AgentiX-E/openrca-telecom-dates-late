@@ -20,9 +20,9 @@ echo "   Target: Telecom — dates-late (2020_05_26, 2020_05_27, 2020_05_28, 202
 pip3 install --quiet gdown
 
 # Download entire OpenRCA dataset (68 GB total, filtered after)
-gdown --folder "${GOOGLE_DRIVE_FOLDER}" \
+gdown --folder "${GOOGLE_DRIVE_FOLDER}" --no-cookies \
       -O "${DATASET_ROOT}/" \
-      --remaining-ok
+      --continue
 
 echo ""
 echo "📂 Filtering to keep only target dates..."
