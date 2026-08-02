@@ -15,7 +15,7 @@ permissions:
 jobs:
   cache:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 240
     env:
       SYSTEM: Telecom
       SLICE_KEY: telecom-late

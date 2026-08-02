@@ -17,10 +17,10 @@ echo "   Folder ID: ${GOOGLE_DRIVE_FOLDER}"
 echo "   Target: Telecom — dates-late (2020_05_26, 2020_05_27, 2020_05_28, 2020_05_31)"
 
 # Install gdown if missing
-pip install -q gdown
+pip3 install --quiet gdown
 
 # Download entire OpenRCA dataset (68 GB total, filtered after)
-gdown --folder "https://drive.google.com/drive/folders/${GOOGLE_DRIVE_FOLDER}" \
+gdown --folder "${GOOGLE_DRIVE_FOLDER}" \
       -O "${DATASET_ROOT}/" \
       --remaining-ok
 
