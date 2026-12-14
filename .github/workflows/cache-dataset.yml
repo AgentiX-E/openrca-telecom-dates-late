@@ -28,7 +28,7 @@ jobs:
         id: dataset-cache-restore
         with:
           path: dataset/
-          key: telecom-late-v1
+          key: telecom-late-v2
 
       # ── 2. Download + filter on cache miss or force ──
       - name: Download and filter dataset
@@ -41,7 +41,7 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: dataset/
-          key: telecom-late-v1
+          key: telecom-late-v2
 
       # ── 4. Report ──
       - name: Report cache status
@@ -50,7 +50,7 @@ jobs:
           echo "=== Cache Report ==="
           echo "Slice: telecom-late"
           echo "System: Telecom (dates-late)"
-          echo "Dates: 2020_05_26, 2020_05_27, 2020_05_28, 2020_05_31"
+          echo "Dates: 2020_05_26, 2020_05_27, 2020_05_28, 2020_05_29, 2020_05_30, 2020_05_31"
           if [ "${{ steps.dataset-cache-restore.outputs.cache-hit }}" = "true" ]; then
             echo "Status: Cache HIT — no download needed"
           else
