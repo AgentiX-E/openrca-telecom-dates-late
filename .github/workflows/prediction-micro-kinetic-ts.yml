@@ -28,7 +28,7 @@ jobs:
         id: dataset-cache
         with:
           path: dataset/
-          key: telecom-late-v2
+          key: telecom-late-v3
 
       # ── 2. Download dataset on cache miss ──
       - name: Download dataset from Google Drive
