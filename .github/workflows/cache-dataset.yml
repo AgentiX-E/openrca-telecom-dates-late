@@ -28,7 +28,7 @@ jobs:
         id: dataset-cache-restore
         with:
           path: dataset/
-          key: telecom-late-v2
+          key: telecom-late-v3
 
       # ── 2. Download + filter on cache miss or force ──
       - name: Download and filter dataset
