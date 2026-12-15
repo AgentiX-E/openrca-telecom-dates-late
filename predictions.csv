@@ -1,0 +1,165 @@
+row_id,task_index,prediction
+22,4,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2020-05-26 02:11:00"",
+        ""root cause reason"": ""db connection limit""
+    }
+}"
+23,1,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2020-05-26 02:41:00""
+    }
+}"
+24,2,"{
+    ""1"": {
+        ""root cause reason"": ""network delay""
+    }
+}"
+25,4,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2020-05-26 03:40:00"",
+        ""root cause reason"": ""CPU fault""
+    }
+}"
+26,3,"{
+    ""1"": {
+        ""root cause component"": ""os_020""
+    }
+}"
+27,7,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2020-05-26 04:46:00"",
+        ""root cause component"": ""os_001"",
+        ""root cause reason"": ""network delay""
+    }
+}"
+28,7,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2020-05-26 05:22:00"",
+        ""root cause component"": ""docker_002"",
+        ""root cause reason"": ""CPU fault""
+    }
+}"
+29,4,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2020-05-27 00:30:00"",
+        ""root cause reason"": ""CPU fault""
+    }
+}"
+30,3,"{
+    ""1"": {
+        ""root cause component"": ""docker_001""
+    }
+}"
+31,4,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2020-05-27 01:24:00"",
+        ""root cause reason"": ""CPU fault""
+    }
+}"
+32,6,"{
+    ""1"": {
+        ""root cause component"": ""docker_004"",
+        ""root cause reason"": ""CPU fault""
+    }
+}"
+33,6,"{
+    ""1"": {
+        ""root cause component"": ""db_007"",
+        ""root cause reason"": ""db close""
+    }
+}"
+34,7,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2020-05-27 02:54:00"",
+        ""root cause component"": ""db_007"",
+        ""root cause reason"": ""db connection limit""
+    }
+}"
+35,6,"{
+    ""1"": {
+        ""root cause component"": ""docker_001"",
+        ""root cause reason"": ""CPU fault""
+    }
+}"
+36,4,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2020-05-27 05:45:00"",
+        ""root cause reason"": ""CPU fault""
+    }
+}"
+37,2,"{
+    ""1"": {
+        ""root cause reason"": ""CPU fault""
+    }
+}"
+38,2,"{
+    ""1"": {
+        ""root cause reason"": ""CPU fault""
+    }
+}"
+39,3,"{
+    ""1"": {
+        ""root cause component"": ""docker_004""
+    }
+}"
+40,2,"{
+    ""1"": {
+        ""root cause reason"": ""CPU fault""
+    }
+}"
+41,1,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2020-05-29 03:48:00""
+    }
+}"
+42,5,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2020-05-30 00:14:00"",
+        ""root cause component"": ""docker_001""
+    }
+}"
+43,6,"{
+    ""1"": {
+        ""root cause component"": ""os_009"",
+        ""root cause reason"": ""network delay""
+    }
+}"
+44,5,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2020-05-30 03:44:00"",
+        ""root cause component"": ""os_020""
+    }
+}"
+45,1,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2020-05-30 04:14:00""
+    }
+}"
+46,6,"{
+    ""1"": {
+        ""root cause component"": ""docker_002"",
+        ""root cause reason"": ""CPU fault""
+    }
+}"
+47,3,"{
+    ""1"": {
+        ""root cause component"": ""os_021""
+    }
+}"
+48,1,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2020-05-31 03:18:00""
+    }
+}"
+49,1,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2020-05-31 03:48:00""
+    }
+}"
+50,5,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2020-05-31 04:18:00"",
+        ""root cause component"": ""docker_002""
+    }
+}"
